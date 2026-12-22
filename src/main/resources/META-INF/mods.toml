@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="villagertrade"
+version="1.0.0"
+displayName="Villager Trade Control"
+authors="Fuzzey"
+description='''Locks trading interactions individually for configured villager professions and trader entity types.'''
+
+[[dependencies.villagertrade]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.villagertrade]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
